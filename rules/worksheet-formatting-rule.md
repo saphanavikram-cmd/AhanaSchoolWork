@@ -59,6 +59,14 @@ Use this rule whenever creating printable worksheets for Ahana.
 - Add decorative flowers, stars, smileys, rainbows, hearts, or sparkles in page corners.
 - Add yellow stars near answer lines.
 
+## End-of-Sentence Emoji Rule
+- NEVER place black squares, unsupported glyphs, or solid square symbols at the end of sentences.
+- Every sentence ending decoration MUST use a visible supported emoji.
+- Replace unsupported symbols with emojis such as:
+  - 😊 🌟 📚 ✏️ 🐶 🚀 🌈 ⭐ 🏆 📘
+- Perform a final scan of every sentence ending before PDF generation.
+- If any square symbol appears, automatically replace it with a supported emoji.
+
 ## Critical Emoji Rendering Rule
 - NEVER allow unsupported emoji glyphs.
 - NEVER allow black squares or solid square symbols.
@@ -94,6 +102,8 @@ Before final PDF generation, validate:
 
 - No black squares anywhere
 - No unsupported emoji symbols
+- No square symbols at sentence endings
+- Every sentence ending uses a visible supported emoji
 - All highlights visible
 - No overlapping text
 - All sentence numbers correct
