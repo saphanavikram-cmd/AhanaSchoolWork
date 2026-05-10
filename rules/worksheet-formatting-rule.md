@@ -2,38 +2,105 @@
 
 Use this rule whenever creating printable worksheets for Ahana.
 
-## Page Setup
-- Create a printable PDF in a colorful, child-friendly format.
-- Use a clean page border on all sides, preferably purple or another bright color.
-- Keep enough margin so text and borders do not touch.
-- Font: Times New Roman or closest available serif font.
-- Font size: 14 pt for worksheet questions and directions.
-- Title should be larger, colorful, and centered.
+# Overall Design Style
+- Worksheet must look cheerful, premium, colorful, and visually balanced.
+- Design should resemble modern illustrated school worksheets for Grade 5 students.
+- Use a portrait page layout.
+- Use a thick purple border around the entire page.
+- Keep generous margins so decorations do not overlap text.
+- Use Times New Roman font throughout the worksheet.
+- Font size for body text and questions must be 14 pt.
+- Worksheet title should be large, centered, decorative, and colorful.
 
-## Visual Style
-- Use a bright, cheerful worksheet style suitable for Grade 5.
-- Add smileys and emojis around the title, directions, questions, and page edges.
-- Do not allow unsupported emoji glyphs to appear as black or solid squares.
-- If an emoji does not render correctly, replace it with a simple supported symbol, image icon, or plain decorative shape.
-- At the end of every sentence/question, use a visible emoji or small decorative icon, not a black square.
-- Use yellow stars near answer lines or as decorative markers.
+# Title Area
+- Add cute decorations around the title.
+- Add colorful smiley faces, stars, hearts, pencils, flowers, or rainbow-style icons around the header.
+- Title should look playful but still readable.
+- Example style:
+  - 🌟 Clauses Worksheet for Grade 5 🌟
+  - Decorative stars beside title
+  - Smiley emojis in corners
 
-## Clause Highlighting Style
-- Highlight the target clause clearly.
-- Use yellow highlighting for one type of clause and light green highlighting for another when helpful.
-- Highlight only the clause being tested, not the whole sentence.
-- Keep sentence capitalization normal. Do not accidentally start mid-sentence clauses with lowercase unless grammatically correct.
+# Directions Section
+- Directions should appear inside a clean rounded or highlighted section.
+- Use colorful emphasis for grammar terms.
+- Example:
+  - Independent Clause → blue
+  - Dependent Clause → green
+- Add small emojis beside the instructions.
+- Directions should remain uncluttered and readable.
 
-## Worksheet Structure
-- Each sentence should include two clauses together.
-- The highlighted clause should be either an Independent Clause or a Dependent Clause.
-- Ask the student to write whether the highlighted clause is Independent or Dependent.
-- Provide enough blank writing space after each question.
-- Put the answer key on a separate page.
+# Question Formatting Rules
+- Every question must contain TWO clauses together.
+- One clause must be highlighted.
+- Student identifies whether highlighted clause is Independent or Dependent.
 
-## Quality Check Before Final PDF
-- Check every emoji/icon. Replace any black square or unsupported character.
-- Check that no solid black squares appear at the end of sentences.
-- Check that all sentence numbers are correct.
-- Check that highlighted clauses match the answer key.
-- Check that the PDF is colorful, readable, and child-friendly.
+## Highlighting Rules
+- Highlight ONLY the clause being tested.
+- Use soft yellow highlighting for one clause type.
+- Use soft green highlighting for another clause type.
+- Highlighted text must remain readable.
+- Use blue underlined bold text inside the highlighted area.
+- Do not highlight punctuation outside the clause.
+
+## Sentence Layout Rules
+- Sentence number should be large and dark blue.
+- Keep consistent spacing between questions.
+- Do not allow awkward wrapping of highlighted text.
+- Keep punctuation clean and readable.
+- Ensure capitalization is grammatically correct.
+- Never start a sentence fragment with lowercase accidentally.
+
+# Emoji and Decoration Rules
+- Add small decorative emojis beside questions.
+- Use child-friendly emojis such as:
+  - 😊 🌟 📚 ✏️ 🐶 🚀 🌈 🏆 📘 🎈 ⭐
+- Decorations should be balanced across the page.
+- Add decorative flowers, stars, smileys, rainbows, hearts, or sparkles in page corners.
+- Add yellow stars near answer lines.
+
+## Critical Emoji Rendering Rule
+- NEVER allow unsupported emoji glyphs.
+- NEVER allow black squares or solid square symbols.
+- If an emoji cannot render properly:
+  - replace it with another supported emoji
+  - or replace it with a decorative icon/symbol.
+- Perform final validation before generating PDF.
+
+# Answer Area Rules
+- Add a clean answer line after each question.
+- Add yellow stars beside answer lines.
+- Keep enough writing space for students.
+- Maintain alignment of answer lines.
+
+# Page Decoration Rules
+- Add colorful decorations along page edges.
+- Use balanced spacing so decorations do not distract from reading.
+- Bottom corners may include:
+  - smileys
+  - stars
+  - flowers
+  - hearts
+- Keep decorations child-friendly and classroom-safe.
+
+# Answer Key Rules
+- Put answer key on a separate page.
+- Keep same colorful style on answer-key page.
+- Use readable spacing.
+- Add small decorative emojis.
+
+# Quality Validation Checklist
+Before final PDF generation, validate:
+
+- No black squares anywhere
+- No unsupported emoji symbols
+- All highlights visible
+- No overlapping text
+- All sentence numbers correct
+- Answer key matches worksheet
+- Border visible on all sides
+- Font size is 14 pt
+- Font style is Times New Roman
+- PDF looks colorful and visually balanced
+- Decorations are evenly distributed
+- Worksheet remains easy to read
